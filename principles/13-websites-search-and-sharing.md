@@ -15,7 +15,7 @@ Public pages must:
 - say what the project does and who it serves;
 - distinguish current capabilities from planned work;
 - state maturity and limitations when needed to understand the offer;
-- describe ownership, publishing, partnership, and sponsorship relationships with the [relationship wording](https://github.com/plystra/handbook/blob/main/relationships/README.md#public-wording);
+- describe ownership, partnership, and sponsorship relationships with the [relationship wording](https://github.com/plystra/handbook/blob/main/relationships/README.md#public-wording);
 - keep metadata and machine-readable summaries consistent with visible content.
 
 Public sites carry no roadmap, milestone list, or gate status. One plain line about maturity is enough; plans belong in the project's own documentation, not on its public pages.

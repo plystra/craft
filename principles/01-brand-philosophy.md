@@ -15,7 +15,7 @@ The Plystra brand is carried by a few recurring ideas:
 - individual agency;
 - craft over spectacle.
 
-A project's own site and cards carry the shared wordmark lockup described in [wordmark](04-visual-identity.md#6-wordmark). The parent brand should create trust and coherence, not crowd out the product.
+A project presented under the Plystra brand carries the shared wordmark lockup described in [wordmark](04-visual-identity.md#6-wordmark) on its own site and cards. A Plystra project with a name of its own may maintain an independent brand identity and keep the Plystra wordmark off its brand surfaces as described in [wordmark](04-visual-identity.md#6-wordmark) and [Plystra Projects](https://github.com/plystra/handbook/blob/main/relationships/plystra-projects.md). The parent brand should create trust and coherence, not crowd out the product.
 
 ## 2. Positioning statement
 

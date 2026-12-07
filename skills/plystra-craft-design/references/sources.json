@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "tooling/build-skills.ts",
   "skill": "plystra-craft-design",
-  "craftVersion": "3.0.0",
+  "craftVersion": "3.1.0",
   "canonicalBaseUrl": "https://github.com/plystra/craft/blob/main/",
   "sources": [
     {
       "path": "principles/04-visual-identity.md",
-      "sha256": "72f5faf2830d6ff89fd473d98b002c84c32e0fdfaf8966f9f14e9f9db8247f3e",
+      "sha256": "6be41954611e5a8920e7207a7f4c074d1c6fd18266d44eb4a3c2cc3d68db9d57",
       "selection": null,
       "output": "references/visual-identity.md"
     },
@@ -39,19 +39,19 @@
   "outputs": [
     {
       "path": "assets/templates/ui-review-checklist.md",
-      "sha256": "a3621c0c3b24879f24fa0e1fe8cb4c1d9c948bb6c8354e444526dc2477c9e210"
+      "sha256": "361029bd5a592e35c9f81cf3fa94b1cab3381c28293280837c7054e85c716e7d"
     },
     {
       "path": "references/accessibility.md",
-      "sha256": "a92c685636c3f6aa7847cdf07acfeb7e7b910ba974faa651f942737bccb05823"
+      "sha256": "076cbf003f98d30d28280be6a71130671d4e4d75bd36a573da7df1fa69294cd0"
     },
     {
       "path": "references/index.md",
-      "sha256": "cc8073aa925fd1b49ba301b64cdf462ec6cffdfa8630c3f13277a19413050ed0"
+      "sha256": "fcecf0cd444db25300cf8d8eaa423e5f0a7badcc94014f57afb053b437e07c2e"
     },
     {
       "path": "references/interface-design.md",
-      "sha256": "a7468a9c70c4e03b62fd05ea4f4cf9882c2a7910674091692468af5a1b4812f7"
+      "sha256": "acc938f5a4e4743af720fc60616f1d5d4ad720786a878e9cf5c3b6507785d439"
     },
     {
       "path": "references/LICENSE",
@@ -59,7 +59,7 @@
     },
     {
       "path": "references/visual-identity.md",
-      "sha256": "b708d21dde8d0d5e721d65e0c1b0985ce60b12498d7ad7ca27d71ecbb4f92dd5"
+      "sha256": "b52d97f7cdaf6ccdd726cc4c69c9f2062fdb0d777d406183c4a87c7da3b35b14"
     }
   ]
 }

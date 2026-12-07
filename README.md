@@ -25,7 +25,7 @@ How much of Craft a project must follow depends on its relationship to Plystra. 
 | Relationship | Craft obligations |
 | --- | --- |
 | **Plystra project** | Must follow the full philosophy. |
-| **Partner project** | Must meet the Craft provisions named in its partnership agreement, and is reviewed against them before Plystra's participation is stated. |
+| **Partner project** | Must meet only the Craft provisions agreed before review and named in its partnership agreement, is reviewed against those provisions before the partnership begins (whether or not Plystra's participation is stated publicly), and is reviewed against those agreed provisions on subsequent reviews. |
 | **Sponsored project** | Not bound. It may adopt any part of the philosophy. |
 
 Throughout this repository, **Plystra projects** means projects owned by Plystra LLC, whatever their name. Partner and sponsored projects are named explicitly when a rule applies to them; otherwise a provision does not bind them unless they adopted it. A voluntary adoption claim must identify its actual scope and the revision reviewed. Adopting the philosophy does not establish a relationship with Plystra or permission to use the Plystra name.
@@ -86,7 +86,7 @@ Skills follow [what the project contains](ADOPTION.md#3-applicability-follows-th
 
 | Skill | Install when | Adds |
 | --- | --- | --- |
-| [`plystra-craft`](skills/plystra-craft/SKILL.md) | Always, in every Plystra project. | Requirement levels and applicability, brand and relationship wording, product, writing, documentation, privacy notices, releases and maintenance, licensing and claims, and the `PROJECT_PRINCIPLES.md` record. |
+| [`plystra-craft`](skills/plystra-craft/SKILL.md) | Always, in every Plystra project. In a partner project, only when its partnership agreement calls for it. | Requirement levels and applicability, brand standards and Craft scope, product, writing, documentation, privacy notices, releases and maintenance, licensing and claims, and the `PROJECT_PRINCIPLES.md` record. |
 | [`plystra-craft-code`](skills/plystra-craft-code/SKILL.md) | The project contains source code: an app, service, library, CLI, script, or firmware. | Code working standards, engineering, security, and operational readiness. |
 | [`plystra-craft-design`](skills/plystra-craft-design/SKILL.md) | The project has a visual identity or an interface people see or operate: app UI, website, print, or physical design. | Visual identity, interface design, accessibility, and the UI review checklist. |
 | [`plystra-craft-website`](skills/plystra-craft-website/SKILL.md) | The project operates an official website or public web documentation. | Search, sharing, `robots.txt`, `sitemap.xml`, `/llms.txt`, and release verification. |

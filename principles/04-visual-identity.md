@@ -104,17 +104,19 @@ General rules:
 
 ## 6. Wordmark
 
-Plystra has no logo. Its identity is the wordmark, set in type, including its dots. Do not add a symbol, monogram, or mark beside it, and do not draw one for a project.
+Plystra itself has no logo. Its identity is the wordmark, set in type, including its dots. Do not add a symbol, monogram, or mark beside the Plystra wordmark, and do not draw one for a project presented under the Plystra brand.
 
-A project uses the lockup `PLYSTRA | PROJECT`, with the project name in the second cell. The wordmark always stands on the current mode's ground: on light in light mode and on dark in dark mode, with that mode's colors for the dots. Do not place it on an inverted block, a photograph, or a noisy background.
+A Plystra project presented under the Plystra brand uses the lockup `PLYSTRA | PROJECT`, with the project name in the second cell. The wordmark always stands on the current mode's ground: on light in light mode and on dark in dark mode, with that mode's colors for the dots. Do not place it on an inverted block, a photograph, or a noisy background.
 
-Use the wordmark:
+When a Plystra project uses the wordmark, place it:
 
 - in the header and footer of official sites;
 - on sharing images and cards;
 - in repository documentation where brand affiliation matters.
 
-A partner or sponsored project may use the wordmark only as its written consent permits, as described in the handbook's [Brand Use](https://github.com/plystra/handbook/blob/main/brand-use.md). There, it identifies participation or support, not ownership or operation.
+A Plystra project with a name of its own may establish a complete, independent brand identity—including its own name, logo, mark, and visual system—and keep the Plystra wordmark off its brand surfaces, as described in [Plystra Projects](https://github.com/plystra/handbook/blob/main/relationships/plystra-projects.md). Brand independence does not change ownership: its records and formal relationship statements still identify it as a Plystra project.
+
+Partner and sponsored projects must not use the Plystra wordmark, lockup, or other Plystra brand visual assets. Those relationships permit only the text wording authorized under [Brand Use](https://github.com/plystra/handbook/blob/main/brand-use.md) and grant no right to use Plystra's visual identity.
 
 Avoid:
 
@@ -125,12 +127,13 @@ Avoid:
 
 ## 7. Project identity
 
-Affiliation must be accurate, but visual similarity to the parent brand is not required. Shared principles do not require identical colors, typography, density, or emotional tone.
+Affiliation must be accurate, but visual similarity to the parent brand is not required. Shared principles do not require identical colors, typography, density, or emotional tone, and Plystra's own visual identity rules do not restrict independently branded projects from building a distinct visual system.
 
 Each project's site must have its own look. It must not look like the brand site, and it must not be cast from the same mould as another project's site with only the colors changed. Shared foundations such as a rendering setup or a type stack may be reused; the visual language, layout, and figures should come from the project's own subject.
 
 A project may define:
 
+- its own logo, mark, and complete visual system, when it carries a name of its own;
 - palette and typography;
 - layout language;
 - landing page motion direction;

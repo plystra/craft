@@ -2,18 +2,18 @@
   "schemaVersion": 2,
   "generator": "tooling/build-skills.ts",
   "skill": "plystra-craft",
-  "craftVersion": "3.0.0",
+  "craftVersion": "3.1.0",
   "canonicalBaseUrl": "https://github.com/plystra/craft/blob/main/",
   "sources": [
     {
       "path": "ADOPTION.md",
-      "sha256": "47f91b27f5adbf3dd492cee3257cf1206abf19945746f3fc02171ce3d013aac2",
+      "sha256": "d04b2acf2cee29d96235c604516877634f4c6dc0c0ec5fa80524ebea99efde8e",
       "selection": null,
       "output": "references/applying-craft.md"
     },
     {
       "path": "README.md",
-      "sha256": "0c626072001b4638b4e0cfaa75e74d8482310639d90ded009f845b85f96e19c3",
+      "sha256": "f272dcd13bbbdeae4a59f0a85080925dfe747678d7993dd2e936a44737135990",
       "selection": [
         "Scope and project relationships"
       ],
@@ -21,7 +21,7 @@
     },
     {
       "path": "principles/01-brand-philosophy.md",
-      "sha256": "5b1e5d48362716a73d1f1a40a12e2736405c16b44949268215090105706db2f6",
+      "sha256": "e23752305e658f19a71ec7ccc6dc17ffecb54d17443c995d4149a901de566b56",
       "selection": null,
       "output": "references/brand.md"
     },
@@ -99,35 +99,35 @@
   "outputs": [
     {
       "path": "assets/templates/decision-record.md",
-      "sha256": "5710187f4fb6a2ec648054fafb19ecc35572c8929178e05ab0dddb2b6cf2d71a"
+      "sha256": "b982c644f2c30c496b7156469be61f172f31b42458c0dffd7fc5cd4e8ebe7c17"
     },
     {
       "path": "assets/templates/project-principles.md",
-      "sha256": "e3aed8b13699cdcc2f0fce67280adbe0212469e4c024be4079e08a3473fc4001"
+      "sha256": "dd205a0443bd39519e839c81bd65f8d59bc346961810fa4eb348c16cf67eaf0c"
     },
     {
       "path": "assets/templates/project-readme.md",
-      "sha256": "131d0cb2ab158d33290c13efb17fce97b97af19757cd6606a121430e9bd20c01"
+      "sha256": "17e2392bbd1cba8ddf2053ab4ed6bba1f509c288ace0e0a33a87967357fefa8c"
     },
     {
       "path": "assets/templates/release-notes.md",
-      "sha256": "c3167dd77d3a2951abd59916fcd1c87e2c86863e0b1829dc228b91126942abfd"
+      "sha256": "1a316cbec4c7ab13683955620788b47d27c15cdac0728e3a7b758811beabe107"
     },
     {
       "path": "references/applying-craft.md",
-      "sha256": "87a3cb15fa2c4bc4b5b0a1868c3cee182e4daef33f28ea9c896025737ee58416"
+      "sha256": "03e9dcfe96306d1f5c943be63e2feec269f891a6cab1f7372c5d72e09a2fd556"
     },
     {
       "path": "references/brand.md",
-      "sha256": "bb0c9746f36774a49fa17c78cdeda9765740ceec28595cec53f2e9a690c6c085"
+      "sha256": "fc9fb71518730a5deb0cbaa902266b6fa76b628e8b4d58a1788b68a08fa08171"
     },
     {
       "path": "references/documentation.md",
-      "sha256": "b5edce6b6c9ae331d82944899c656ba82320d500659e47256b3a96ca1a36f960"
+      "sha256": "9ed8247c454a9e26127e8041f630b59326c39145cec43f62940493e8d1a36462"
     },
     {
       "path": "references/index.md",
-      "sha256": "15f70640fbe8371e92ee8eca11147e00c5cb90891aaf12b4ad9afe7f06d345f2"
+      "sha256": "98006a62ffe869ad45fda10727aee4d468b94250220eafa9a31f67620da9e22b"
     },
     {
       "path": "references/LICENSE",
@@ -135,27 +135,27 @@
     },
     {
       "path": "references/ownership-licensing-claims.md",
-      "sha256": "5c6629171d9ac9c42eccb51a89600e5b315b73bc57168692e587795695016b48"
+      "sha256": "ea6473878fa4bf5f47aae4665cd9b3db47a936c0848b7c374122980919700ed8"
     },
     {
       "path": "references/plystra-scope.md",
-      "sha256": "0496b2543408cceda967ff10d5432dd4905e2649c88d511e53eaf4035598ca97"
+      "sha256": "e2663b49e0ed8bad7cc046bf67ffeb0602098e5d7377e12ef2494fd2ae23e0c5"
     },
     {
       "path": "references/privacy-and-data.md",
-      "sha256": "0ba1ae6443821494dea441576e8355047d0de17f8ef9e3bccac99529902075ac"
+      "sha256": "b14a8977053fe605d0c083bb904ab83d45c3a2089401a99e728edf7142973dbd"
     },
     {
       "path": "references/product.md",
-      "sha256": "e4a8fa6836c3aad2e818e9f1e7e130a2d784a226f4cff5e52be5e7d3f33b1ed2"
+      "sha256": "3c61e452b7b4df0370cd13114606bb7277d34b642442e27ce4cedcc540055c9b"
     },
     {
       "path": "references/release-and-maintenance.md",
-      "sha256": "aedfe74f5f0b8c7d05f4304918990216d503d95f3630b026afc1996ff6a0b824"
+      "sha256": "e122bba9278f04dd96d025979a41dfa40a8d97e99c5d4d1653b3ca65ef55ff6b"
     },
     {
       "path": "references/writing.md",
-      "sha256": "156aac12d1c371fe7f4a4ac2b7ddb45d7434bfe1e98c715ac9abaa80fe8593df"
+      "sha256": "37077a5cf279622e062f09c562a07421a96e5bf49bc3bd74dc2733fba34f552c"
     }
   ]
 }

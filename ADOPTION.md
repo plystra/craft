@@ -51,6 +51,7 @@ The current version of the philosophy is recorded below. Distributed skills reco
 
 | Version | Effective date | Change |
 | --- | --- | --- |
+| 3.1.0 | 2026-12-08 | Allowed independently named Plystra projects to establish an independent brand identity (including their own name, logo, mark, and visual system) and keep the Plystra wordmark off their brand surfaces; clarified that partner and sponsored projects must not use the Plystra wordmark, lockup, or brand visual assets; aligned partner Craft review scope and timing, skill installation rules, and Handbook boundaries; removed obsolete `publishing` relationship references. |
 | 3.0.0 | 2026-10-24 | Plystra's charter, stewardship, governance, brand-use permissions, project relationships, and their public wording moved to the [Plystra Handbook](https://github.com/plystra/handbook). Sub-brands were removed as a relationship. Partner projects meet the provisions named in their agreement, and sponsorship no longer carries admission requirements. The standard of care, what Plystra avoids, and public posture moved into Brand Philosophy and Language and Writing. The stewardship skill was retired. |
 | 2.0.2 | 2026-10-20 | Governance names Plystra LLC as the company that operates Plystra and holds its direction; the first governance stage is company stewardship. No obligation changes. |
 | 2.0.1 | 2026-10-19 | Plystra LLC is named as steward, copyright holder and the party that permits brand use. No obligation changes. |
